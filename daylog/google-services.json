@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "86909812895",
+    "project_id": "daylog-5517e",
+    "storage_bucket": "daylog-5517e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:86909812895:android:72c95f23ea4926b4daa2aa",
+        "android_client_info": {
+          "package_name": "org.daylog"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOunX4OEyivVNpzRiDXzuf_cq_703K0QE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
